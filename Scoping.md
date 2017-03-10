@@ -25,6 +25,7 @@ You can use this form to submit a new query. We will download the metadata for t
 This page shows the progress of the query getter. We download a query in the background, and print the output to a log file to show you how far through the process is. During initialisation, the log file may not be visible straight away, and you may need to refresh the page a few times before the page loads correctly. Once query getter has finished, you will be able to upload the document metadata to the database with a button below the log printout.
 
 ## [Documents]()
+
 ### Fields
 The Documents page lets you view the downloaded metadata for the documents associated with each query. A list of available fields appears at the top. Click on a greyed out field to add it as a column. Click the filter button in each field to send the field code to the first available box in the filter form. Clicking on the usernames will show the ratings that user gave for each document. If users have rated documents for multiple tags in each query, filter by tag to prevent duplicate results.
 ### Filter
@@ -35,6 +36,45 @@ This form filters documents:
 - Combine multiple conditions by selecting AND or OR (a new row will appear)
 If you want to save this filter for later (documents are assigned to users by tag and query), write a tag name for the filter and click save. To tag all documents, leave the name blank.
 
+Download the fields for the documents that match the filter by clicking Download.
+
 ### Table
+The table shows the selected fields of the first 100 documents that match the filter applied (if any). Click the arrows by the field titles to sort the documents (note that sorting by multiple fields works imperfectly).
+
+When User fields are selected, click the value to toggle the relevance ratings.
 
 # Vignettes
+## Document upload
+
+## Screening results
+### Assigning documents to users
+From the [Home]() page
+- find the appropriate query, using the user and technology buttons to filter queries
+- click on the link in the Documents column.
+
+![qselect](https://github.com/mcallaghan/tmv/raw/master/documentation/qselect.gif)
+From the [Documents]() Page
+
+- tag all the documents, or filter and tag the documents if desired, and go to the query page
+
+![tagall](https://github.com/mcallaghan/tmv/raw/master/documentation/tagall.gif)
+
+From the [Query]() Page
+- define the inclusion/exclusion criteria which will appear when screening documents
+- assign users to the the query
+- drag the slider to adjust the number of documents to be screened
+- select between *double check* and *split documents*
+- click *assign* to assign the documents
+
+![assign](https://github.com/mcallaghan/tmv/raw/master/documentation/assign.gif)
+
+### Screen Assigned Documents
+From the user page
+- Click on the link in the *To Review* for the query you want to screen 
+- For each document, choose the button from the four buttons which best describes the relevance of this document
+   - You can add notes 
+   - If you think the document is associated with another technology, click the grey button for that technology
+   - You can exit and return to the same place at any time
+   - You can go back if you made a mistake, or revisit your results by clicking on the *reviewed* link in your user page 
+
+![screen](https://github.com/mcallaghan/tmv/raw/master/documentation/screen.gif)
