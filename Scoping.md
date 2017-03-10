@@ -26,8 +26,15 @@ This page shows the progress of the query getter. We download a query in the bac
 
 ## [Documents]()
 ### Fields
-The Documents page lets you view the downloaded metadata for the documents associated with each query. A list of available fields appears at the top. Click on a greyed out field to show that field. Click the filter button in each field to send the field code to the first available box in the filter form
+The Documents page lets you view the downloaded metadata for the documents associated with each query. A list of available fields appears at the top. Click on a greyed out field to add it as a column. Click the filter button in each field to send the field code to the first available box in the filter form. Clicking on the usernames will show the ratings that user gave for each document. If users have rated documents for multiple tags in each query, filter by tag to prevent duplicate results.
 ### Filter
+This form filters documents: 
+- Enter a field into the first empty box by clicking on the filter button in the field; 
+- Choose an operator
+- Enter the value
+- Combine multiple conditions by selecting AND or OR (a new row will appear)
+If you want to save this filter for later (documents are assigned to users by tag and query), write a tag name for the filter and click save. To tag all documents, leave the name blank.
+
 ### Table
 
 # Vignettes
