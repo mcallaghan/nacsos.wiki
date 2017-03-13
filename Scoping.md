@@ -78,3 +78,11 @@ From the user page
    - You can go back if you made a mistake, or revisit your results by clicking on the *reviewed* link in your user page 
 
 ![screen](https://github.com/mcallaghan/tmv/raw/master/documentation/screen.gif)
+
+### Compare Screening results
+From the [Documents]() page
+- Select the tag field, and filter results by the appropriate tag
+- From the greyed out fields, select the users for whom you want to compare ratings (this may take some time to load)
+- You can compare ratings for each document, and adjust ratings by clicking on the appropriate table cell
+- You can view document relevance percentages at your user page
+- You can download the rated documents by clicking on the download button (all selected fields are included in a csv file)
