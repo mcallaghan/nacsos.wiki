@@ -86,3 +86,5 @@ From the [Documents]() page
 - You can compare ratings for each document, and adjust ratings by clicking on the appropriate table cell
 - You can view document relevance percentages at your user page
 - You can download the rated documents by clicking on the download button (all selected fields are included in a csv file)
+
+![compare screen](https://github.com/mcallaghan/tmv/raw/master/documentation/compare_screen.gif)
