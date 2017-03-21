@@ -1,7 +1,8 @@
 
-= Introduction
+= Scoping Review Helper
 :toc:
 
+== Introduction
 The scoping review helper lets you collect and merge the results of
 queries to Web of Science and Scopus. link:#document-upload[read more]
 
