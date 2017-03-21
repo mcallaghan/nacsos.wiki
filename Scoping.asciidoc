@@ -81,16 +81,26 @@ Click the filter button in each field to send the field code to the
 first available box in the filter form. Clicking on the usernames will
 show the ratings that user gave for each document. If users have rated
 documents for multiple tags in each query, filter by tag to prevent
-duplicate results. ### Filter This form filters documents: - Enter a
+duplicate results.
+
+==== Filter
+This form filters documents:
+
+* Enter a
 field into the first empty box by clicking on the filter button in the
-field; - Choose an operator - Enter the value - Combine multiple
-conditions by selecting AND or OR (a new row will appear) If you want to
+field;
+* Choose an operator
+* Enter the value
+* Combine multiple
+conditions by selecting AND or OR (a new row will appear)
+
+If you want to
 save this filter for later (documents are assigned to users by tag and
 query), write a tag name for the filter and click save. To tag all
 documents, leave the name blank.
 
 Download the fields for the documents that match the filter by clicking
-Download.
+*Download*.
 
 ==== Table
 
@@ -160,7 +170,7 @@ press the assign button to complete the document assignment.
 To remove all document-user assignments from this query, press the
 _remove_ button
 
-=== https://apsis.mcc-berlin.net/user/[User]
+=== https://apsis.mcc-berlin.net/scopint/user/[User]
 
 image:images/user.png[User]
 The *user* page shows each user a list of query-tag combinations for
@@ -178,12 +188,71 @@ documents marked *relevant* _or_ **irrelevant**.
 
 === Screen
 
+image:images/screen.png[User]
+The *Screen* page shows you a document for screening that belongs to a selected
+tag and is unrated or rated according to the link clicked at the user page.
+The page highlights the
+words in the abstract with match query terms, and provides a link to the full
+document (Note that this may be behind a paywall) for further clarification.
+A progress bar shows how many documents in the category you clicked on are still
+to be reviewed.
+From this page, you can
+
+* Write a note that will be attached to this document (using the text box and
+  the add note button)
+* Associate the document with a technology it has not already been associated
+with (by clicking on grey technology buttons)
+* Rate the relevance of the document (by clicking the relevant button below the
+  document box)
+
+Once you rate the document, the next document that matches the criteria will
+be loaded. Press *back* to load the last document to be reviewed (Note that
+substantial revisions may be easier from the link:#documents[documents] page).
+
+=== Technologies
+
+image:images/technologies.png[Technologies]
+
+From the *technologies* page, you can inspect the technologies in the system,
+update some basic information, and add new technologies.
 
 == Vignettes
 
 
 === Document upload
 
+==== Entering the query
+
+From the link:#home[Home] page
+
+* Scroll to the *query getter* form*
+* Enter a name for the query
+* Select whether the query is to be applied to _Web of Science_ _Scopus_ or
+  _internal_ if it is to combine two existing queries
+* Enter the query text (Make sure you have checked this on the appropriate
+  database first)
+* Click the *Search Query* Button to begin.
+
+This may take some time to take you to the next page, please wait patiently.
+The next page may not have found the log file immediately, so please refresh
+a few times before giving up. If documents fail to download, try again. If you
+still do not have success, raise an issue
+https://github.com/mcallaghan/tmv/issues[here], or contact callaghan [at]
+mcc-berlin.net.
+
+image:images/get_query.gif[get query]
+
+==== Uploading resulting documents
+
+From the link:#query-progress[Query progress] page,
+
+* Refresh until all documents have been downloaded (this may take some time)
+* Press the button (once) to upload documents
+
+This may also take some time: please wait for the page to refresh, resubmitting
+the form may start the process from the beginning.
+
+image:images/upload_query.gif[upload query]
 
 === Screening results
 
