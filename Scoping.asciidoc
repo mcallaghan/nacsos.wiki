@@ -1,6 +1,6 @@
 
 = Introduction
-------------
+:toc:
 
 The scoping review helper lets you collect and merge the results of
 queries to Web of Science and Scopus. link:#document-upload[read more]
@@ -12,27 +12,29 @@ link:#screening-results[read more]
 There are tools for sorting documents and you can download metadata from
 sets of documents for further analysis link:#documents[read more]
 
-= Pages
+
+
+== Pages
 
 
 
-== link:https://apsis.mcc-berlin.net/scoping/[Home] (Queries)
+=== link:https://apsis.mcc-berlin.net/scoping/[Home] (Queries)
 
 image:images/home.png[Home]
 
 This page shows you a list of active queries and lets you download new
 queries
 
-=== Query Manager
+==== Query Manager
 
-==== Filter
+===== Filter
 
 By default the home page only shows queries you created. Click the user
 and technology buttons to include or exclude queries by user and
 technology. !Note: Any changes made to the table will not be reflected
 in the filters until you refresh the page
 
-==== Query Table
+===== Query Table
 
 
 This table displays the queries that match the filter above. Click on
@@ -42,13 +44,16 @@ link:#documents[Documents] page - if the documents have not been
 updated, click the link:#query-progress[View progress] link to view the
 query's progress and upload the documents once they are finished.
 
-=== Query Getter
+You can change the technology assignment of each query using the dropdown menu
+in the *technology* column.
+
+==== Query Getter
 
 You can use this form to submit a new query. We will download the
 metadata for the documents returned by this query bit by bit from Web of
 Science or Scopus.
 
-== Query Progress
+=== Query Progress
 
 image:images/qprogress.png[Home]
 
@@ -63,11 +68,11 @@ we combine references from multiple sources, we need to check each new
 document against the old database (accounting for slight variations in
 title) before adding it, to prevent duplicate documents.
 
-== https://apsis.mcc-berlin.net/scoping/documents[Documents]
+=== https://apsis.mcc-berlin.net/scoping/documents[Documents]
 
 image:images/documents.png[Home]
 
-=== Fields
+==== Fields
 The Documents page lets you view the downloaded metadata for
 the documents associated with each query. A list of available fields
 appears at the top. Click on a greyed out field to add it as a column.
@@ -86,7 +91,7 @@ documents, leave the name blank.
 Download the fields for the documents that match the filter by clicking
 Download.
 
-=== Table
+==== Table
 
 The table shows the selected fields of the first 100 documents that
 match the filter applied (if any). Click the arrows by the field titles
@@ -96,11 +101,11 @@ imperfectly).
 When User fields are selected, click the value to toggle the relevance
 ratings.
 
-== https://apsis.mcc-berlin.net/query/[Query]
+=== https://apsis.mcc-berlin.net/query/[Query]
 
 image:images/query.png[Query]
 
-=== Tag table
+==== Tag table
 
 The first table contains a list of tags associated with the selected
 query. If documents from a tag have been assigned to users, the columns
@@ -109,7 +114,7 @@ otherwise, you will see a slider, with which you can adjust the number
 of documents from the tag which you want to assign to users. Click
 delete to delete this tag and its associated user/document assignments.
 
-=== Criteria
+==== Criteria
 
 Enter text here that describes the inclusion/exclusion criteria for the
 query. This will appear on the screening page as a reminder to users.
@@ -137,13 +142,13 @@ This document is about
 Press the *Save changes* button to save any changes you make to the
 criteria
 
-=== User table
+==== User table
 
 This table contains a list of users. Press the switch in the active
 column to associate them with this query. Once they are associated with
 the query they can be assigned documents to screen.
 
-=== Assignment box
+==== Assignment box
 
 
 This box completes the assignment of documents. Choose between *Split
@@ -154,7 +159,7 @@ press the assign button to complete the document assignment.
 To remove all document-user assignments from this query, press the
 _remove_ button
 
-== https://apsis.mcc-berlin.net/user/[User]
+=== https://apsis.mcc-berlin.net/user/[User]
 
 image:images/user.png[User]
 The *user* page shows each user a list of query-tag combinations for
@@ -170,18 +175,18 @@ This page also gives an overview of the relevance. The percentage is
 calculated as the number of documents marked relevant over the number of
 documents marked *relevant* _or_ **irrelevant**.
 
-== Screen
+=== Screen
 
 
-= Vignettes
+== Vignettes
 
 
-== Document upload
+=== Document upload
 
 
-== Screening results
+=== Screening results
 
-=== Assigning documents to users
+==== Assigning documents to users
 
 From the link:#home[Home] page
 
@@ -212,7 +217,7 @@ query
 
 image:images/assign.gif[assign]
 
-=== Screen Assigned Documents
+==== Screen Assigned Documents
 
 From the user page
 
@@ -232,7 +237,7 @@ your user page
 
 image:images/screen.gif[screen]
 
-=== Compare Screening results
+==== Compare Screening results
 
 From the link:#documents[Documents] page
 
