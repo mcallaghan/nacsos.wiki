@@ -1,13 +1,14 @@
 # Introduction
-The scoping review helper lets you collect and merge the results of queries to Web of Science and Scopus. [read more]()
+The scoping review helper lets you collect and merge the results of queries to Web of Science and Scopus. [read more](#document-upload)
 
-You can then work in teams to check each document in a query, or each document in a sample of a query, and mark it as relevant or not. [read more]()
+You can then work in teams to check each document in a query, or each document in a sample of a query, and mark it as relevant or not. [read more](#scoping-results)
 
-There are tools for sorting documents and you can download metadata from sets of documents for further analysis [read more]()
+There are tools for sorting documents and you can download metadata from sets of documents for further analysis [read more](#documents)
 
 # Pages
 
 ## [Home](https://apsis.mcc-berlin.net/scoping/) (Queries)
+![Home](https://github.com/mcallaghan/tmv/raw/master/documentation/home.png)
 This page shows you a list of active queries and lets you download new queries
 
 ### Query Manager
@@ -16,15 +17,15 @@ This page shows you a list of active queries and lets you download new queries
 By default the home page only shows queries you created. Click the user and technology buttons to include or exclude queries by user and technology. !Note: Any changes made to the table will not be reflected in the filters until you refresh the page
 
 #### Query Table
-This table displays the queries that match the filter above. Click on the link in the idea column to go to the [main query page]() for that query. Click on the link in the Documents column to view the [Documents]() page - if the documents have not been updated, click the [View progress]() link to view the query's progress and upload the documents once they are finished.
+This table displays the queries that match the filter above. Click on the link in the idea column to go to the [main query page]() for that query. Click on the link in the Documents column to view the [Documents](#documents) page - if the documents have not been updated, click the [View progress](#query-progress) link to view the query's progress and upload the documents once they are finished.
 
 ### Query Getter
 You can use this form to submit a new query. We will download the metadata for the documents returned by this query bit by bit from Web of Science or Scopus.
 
-## [Query Progress]()
-This page shows the progress of the query getter. We download a query in the background, and print the output to a log file to show you how far through the process is. During initialisation, the log file may not be visible straight away, and you may need to refresh the page a few times before the page loads correctly. Once query getter has finished, you will be able to upload the document metadata to the database with a button below the log printout.
+## [Query Progress](https://apsis.mcc-berlin.net/scoping/)
+This page shows the progress of the query getter. We download a query in the background, and print the output to a log file to show you how far through the process is. During initialisation, the log file may not be visible straight away, and you may need to refresh the page a few times before the page loads correctly. Once query getter has finished, you will be able to upload the document metadata to the database with a button below the log printout. This may also take some time, as because we combine references from multiple sources, we need to check each new document against the old database (accounting for slight variations in title) before adding it, to prevent duplicate documents.
 
-## [Documents]()
+## [Documents](https://apsis.mcc-berlin.net/scoping/)
 
 ### Fields
 The Documents page lets you view the downloaded metadata for the documents associated with each query. A list of available fields appears at the top. Click on a greyed out field to add it as a column. Click the filter button in each field to send the field code to the first available box in the filter form. Clicking on the usernames will show the ratings that user gave for each document. If users have rated documents for multiple tags in each query, filter by tag to prevent duplicate results.
@@ -42,6 +43,8 @@ Download the fields for the documents that match the filter by clicking Download
 The table shows the selected fields of the first 100 documents that match the filter applied (if any). Click the arrows by the field titles to sort the documents (note that sorting by multiple fields works imperfectly).
 
 When User fields are selected, click the value to toggle the relevance ratings.
+
+## [Query](https://apsis.mcc-berlin.net/query/)
 
 # Vignettes
 ## Document upload
