@@ -46,7 +46,7 @@ The table shows the selected fields of the first 100 documents that match the fi
 When User fields are selected, click the value to toggle the relevance ratings.
 
 ## [Query](https://apsis.mcc-berlin.net/query/)
-![Home](https://github.com/mcallaghan/tmv/raw/master/documentation/query.png)
+![Query](https://github.com/mcallaghan/tmv/raw/master/documentation/query.png)
 
 ### Tag table
 The first table contains a list of tags associated with the selected query. If documents from a tag have been assigned to users, the columns show some basic information about the results of the screening, otherwise, you will see a slider, with which you can adjust the number of documents from the tag which you want to assign to users. Click delete to delete this tag and its associated user/document assignments.
@@ -67,13 +67,23 @@ This document is about
 <li><i>Climate Change</i>
 </ul>
 
-Press the "Save changes" button to save any changes you make to the criteria
+Press the **Save changes** button to save any changes you make to the criteria
 
 ## User table
 This table contains a list of users. Press the switch in the active column to associate them with this query. Once they are associated with the query they can be assigned documents to screen.
 
 ## Assignment box
-This box completes the assignment of documents. Choose between "split documents" (to 
+This box completes the assignment of documents. Choose between **Split Documents** (to divide the documents equally between the active users) Or **Double Check Documents** (to assign each document to every user), and press the assign button to complete the document assignment.
+
+To remove all document-user assignments from this query, press the *remove* button
+
+## [User](https://apsis.mcc-berlin.net/user/)
+![User](https://github.com/mcallaghan/tmv/raw/master/documentation/query.png)
+The *user* page shows each user a list of query-tag combinations for which they have been assigned documents for review. The most important column is the **To review** column, which shows assigned documents which have not yet been reviewed. Click on the highlighted numbers in that column to begin / resume reviewing those documents. The **Reviewed** column allows you to rescreen all documents which have already been screened. The two other columns allow you to rescreen all the documents in each respective category.
+
+This page also gives an overview of the relevance. The percentage is calculated as the number of documents marked relevant over the number of documents marked **relevant** *or* **irrelevant**.
+
+## Screen
 
 # Vignettes
 ## Document upload
