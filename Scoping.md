@@ -65,6 +65,7 @@ This document is about
 <ul>
 <li><b>Biochar</b>
 <li><i>Climate Change</i>
+</ul>
 
 Press the "Save changes" button to save any changes you make to the criteria
 
