@@ -23,10 +23,11 @@ This table displays the queries that match the filter above. Click on the link i
 You can use this form to submit a new query. We will download the metadata for the documents returned by this query bit by bit from Web of Science or Scopus.
 
 ## [Query Progress](https://apsis.mcc-berlin.net/scoping/)
+![Home](https://github.com/mcallaghan/tmv/raw/master/documentation/qprogress.png)
 This page shows the progress of the query getter. We download a query in the background, and print the output to a log file to show you how far through the process is. During initialisation, the log file may not be visible straight away, and you may need to refresh the page a few times before the page loads correctly. Once query getter has finished, you will be able to upload the document metadata to the database with a button below the log printout. This may also take some time, as because we combine references from multiple sources, we need to check each new document against the old database (accounting for slight variations in title) before adding it, to prevent duplicate documents.
 
 ## [Documents](https://apsis.mcc-berlin.net/scoping/)
-
+![Home](https://github.com/mcallaghan/tmv/raw/master/documentation/documents.png)
 ### Fields
 The Documents page lets you view the downloaded metadata for the documents associated with each query. A list of available fields appears at the top. Click on a greyed out field to add it as a column. Click the filter button in each field to send the field code to the first available box in the filter form. Clicking on the usernames will show the ratings that user gave for each document. If users have rated documents for multiple tags in each query, filter by tag to prevent duplicate results.
 ### Filter
@@ -45,6 +46,33 @@ The table shows the selected fields of the first 100 documents that match the fi
 When User fields are selected, click the value to toggle the relevance ratings.
 
 ## [Query](https://apsis.mcc-berlin.net/query/)
+![Home](https://github.com/mcallaghan/tmv/raw/master/documentation/query.png)
+
+### Tag table
+The first table contains a list of tags associated with the selected query. If documents from a tag have been assigned to users, the columns show some basic information about the results of the screening, otherwise, you will see a slider, with which you can adjust the number of documents from the tag which you want to assign to users. Click delete to delete this tag and its associated user/document assignments.
+
+### Criteria
+Enter text here that describes the inclusion/exclusion criteria for the query. This will appear on the screening page as a reminder to users. You can use html to customise text appearance, e.g.
+```
+This document is about 
+<ul>
+<li><b>Biochar</b>
+<li><i>Climate Change</i>
+``` 
+will appear as
+
+This document is about 
+<ul>
+<li><b>Biochar</b>
+<li><i>Climate Change</i>
+
+Press the "Save changes" button to save any changes you make to the criteria
+
+## User table
+This table contains a list of users. Press the switch in the active column to associate them with this query. Once they are associated with the query they can be assigned documents to screen.
+
+## Assignment box
+This box completes the assignment of documents. Choose between "split documents" (to 
 
 # Vignettes
 ## Document upload
