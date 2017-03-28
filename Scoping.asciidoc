@@ -1,5 +1,5 @@
 
-= Scoping Review Helper
+= Scoping Review Helper - Technical Documentation
 :toc:
 
 == Introduction
