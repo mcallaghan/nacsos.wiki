@@ -3,7 +3,7 @@
 :numbered:
 
 This document collects questions and answers about what to do in
-circumstances that are not clearly described in the link:Scoping&nbspProtocol.asciidoc[scoping 
+circumstances that are not clearly described in the link:../Scoping-Protocol[scoping 
 review protocol].
 
 === In section 3, we may have to look at the full text of documents as well as the abstracts. Should the article turn out to be relevant in a way that is not obvious from the abstract, do we want to mark the document differently?
