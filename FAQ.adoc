@@ -1,0 +1,30 @@
+= Scoping Review FAQ
+:toc:
+:numbered:
+
+This document collects questions and answers about what to do in
+circumstances that are not clearly described in the link:Scoping&nbspProtocol.asciidoc[scoping 
+review protocol].
+
+=== In section 3, we may have to look at the full text of documents as well as the abstracts. Should the article turn out to be relevant in a way that is not obvious from the abstract, do we want to mark the document differently?
+For now we have agreed to add a note to the document so that other reviewers are
+aware that there is extra relevant information in the full text.
+
+=== After sample screening, should we revise the query?
+If we make changes to the query, we should make sure that any additional documents
+are checked, and we should also look for documents that are removed to make sure
+they are not relevant. This can done either on WoS and Scopus or on our system
+using the NOT operator to view documents that are in one query but not in another.
+we should therefore aim not to make big changes to the query, unless, for example,
+we see terms for a technology that we have missed from our query, or irrelevant
+concepts, that share the same acronym.
+
+=== What happens when we add documents as described in section 4? Do we need to check all of these? Do we need to revise the query?
+As before, we should aim to avoid changes to the query unless it is clear that
+we have missed something important. If we do, we need to make sure we check
+additional and removed documents
+
+The  sample screening process is intended to develop a common understanding
+of the inclusion/criteria, so we should not need to repeat it after adding
+new documents. However, we should check each new document, as will be
+described in further detail according to the process.
