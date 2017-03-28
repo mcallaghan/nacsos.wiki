@@ -27,10 +27,10 @@ image::images/protocol_diagram.png[Protocol procedure]
 
 An link:https://apsis.mcc-berlin.net[IT system] has been set up to
 help us follow this process. It is documented
-link:scoping[here].
+link:scoping-Documentation[here].
 
 This protocol can not describe all possible eventualities, so we have
-set up an link:FAQ[FAQ] to collect and answer questions about what we should do
+set up an link:Scoping-FAQ[FAQ] to collect and answer questions about what we should do
 in circumstances that are unclear.
 
 == Defining the search query
