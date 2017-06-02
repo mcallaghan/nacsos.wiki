@@ -1,0 +1,447 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?asciidoc-toc?>
+<?asciidoc-numbered?>
+<article xmlns="http://docbook.org/ns/docbook" xmlns:xl="http://www.w3.org/1999/xlink" version="5.0" xml:lang="en">
+<info>
+<title>Scoping Review Helper - Technical Documentation</title>
+<date>2017-03-29</date>
+</info>
+<section xml:id="_introduction">
+<title>Introduction</title>
+<simpara>The scoping review helper lets you collect and merge the results of
+queries to Web of Science and Scopus. <link xl:href="#document-upload">read more</link></simpara>
+<simpara>You can then work in teams to check each document in a query, or each
+document in a sample of a query, and mark it as relevant or not.
+<link xl:href="#screening-results">read more</link></simpara>
+<simpara>There are tools for sorting documents and you can download metadata from
+sets of documents for further analysis <link xl:href="#documents">read more</link></simpara>
+</section>
+<section xml:id="_pages">
+<title>Pages</title>
+<section xml:id="__link_xl_href_https_apsis_mcc_berlin_net_scoping_home_link_queries">
+<title><link xl:href="https://apsis.mcc-berlin.net/scoping/">Home</link> (Queries)</title>
+<simpara><inlinemediaobject>
+<imageobject>
+<imagedata fileref="images/home.png"/>
+</imageobject>
+<textobject><phrase>Home</phrase></textobject>
+</inlinemediaobject></simpara>
+<simpara>This page shows you a list of active queries and lets you download new
+queries</simpara>
+<section xml:id="_query_manager">
+<title>Query Manager</title>
+<section xml:id="_filter">
+<title>Filter</title>
+<simpara>By default the home page only shows queries you created. Click the user
+and technology buttons to include or exclude queries by user and
+technology. !Note: Any changes made to the table will not be reflected
+in the filters until you refresh the page</simpara>
+</section>
+<section xml:id="_query_table">
+<title>Query Table</title>
+<simpara>This table displays the queries that match the filter above. Click on
+the link in the idea column to go to the <link xl:href="#query">main query page</link>
+for that query. Click on the link in the Documents column to view the
+<link xl:href="#documents">Documents</link> page - if the documents have not been
+updated, click the <link xl:href="#query-progress">View progress</link> link to view the
+query&#8217;s progress and upload the documents once they are finished.</simpara>
+<simpara>You can change the technology assignment of each query using the dropdown menu
+in the <emphasis role="strong">technology</emphasis> column.</simpara>
+</section>
+</section>
+<section xml:id="_query_getter">
+<title>Query Getter</title>
+<simpara>You can use this form to submit a new query. We will download the
+metadata for the documents returned by this query bit by bit from Web of
+Science or Scopus.</simpara>
+</section>
+</section>
+<section xml:id="_query_progress">
+<title>Query Progress</title>
+<simpara><inlinemediaobject>
+<imageobject>
+<imagedata fileref="images/qprogress.png"/>
+</imageobject>
+<textobject><phrase>Home</phrase></textobject>
+</inlinemediaobject></simpara>
+<simpara>This page shows the progress of the query getter. We download a query in
+the background, and print the output to a log file to show you how far
+through the process is. During initialisation, the log file may not be
+visible straight away, and you may need to refresh the page a few times
+before the page loads correctly. Once query getter has finished, you
+will be able to upload the document metadata to the database with a
+button below the log printout. This may also take some time, as because
+we combine references from multiple sources, we need to check each new
+document against the old database (accounting for slight variations in
+title) before adding it, to prevent duplicate documents.</simpara>
+</section>
+<section xml:id="__link_xl_href_https_apsis_mcc_berlin_net_scoping_documents_documents_link">
+<title><link xl:href="https://apsis.mcc-berlin.net/scoping/documents">Documents</link></title>
+<simpara><inlinemediaobject>
+<imageobject>
+<imagedata fileref="images/documents.png"/>
+</imageobject>
+<textobject><phrase>Home</phrase></textobject>
+</inlinemediaobject></simpara>
+<section xml:id="_fields">
+<title>Fields</title>
+<simpara>The Documents page lets you view the downloaded metadata for
+the documents associated with each query. A list of available fields
+appears at the top. Click on a greyed out field to add it as a column.
+Click the filter button in each field to send the field code to the
+first available box in the filter form. Clicking on the usernames will
+show the ratings that user gave for each document. If users have rated
+documents for multiple tags in each query, filter by tag to prevent
+duplicate results.</simpara>
+</section>
+<section xml:id="_filter_2">
+<title>Filter</title>
+<simpara>This form filters documents:</simpara>
+<itemizedlist>
+<listitem>
+<simpara>Enter a
+field into the first empty box by clicking on the filter button in the
+field;</simpara>
+</listitem>
+<listitem>
+<simpara>Choose an operator</simpara>
+</listitem>
+<listitem>
+<simpara>Enter the value</simpara>
+</listitem>
+<listitem>
+<simpara>Combine multiple
+conditions by selecting AND or OR (a new row will appear)</simpara>
+</listitem>
+</itemizedlist>
+<simpara>If you want to
+save this filter for later (documents are assigned to users by tag and
+query), write a tag name for the filter and click save. To tag all
+documents, leave the name blank.</simpara>
+<simpara>Download the fields for the documents that match the filter by clicking
+<emphasis role="strong">Download</emphasis>.</simpara>
+</section>
+<section xml:id="_table">
+<title>Table</title>
+<simpara>The table shows the selected fields of the first 100 documents that
+match the filter applied (if any). Click the arrows by the field titles
+to sort the documents (note that sorting by multiple fields works
+imperfectly).</simpara>
+<simpara>When User fields are selected, click the value to toggle the relevance
+ratings.</simpara>
+</section>
+</section>
+<section xml:id="__link_xl_href_https_apsis_mcc_berlin_net_query_query_link">
+<title><link xl:href="https://apsis.mcc-berlin.net/query/">Query</link></title>
+<simpara><inlinemediaobject>
+<imageobject>
+<imagedata fileref="images/query.png"/>
+</imageobject>
+<textobject><phrase>Query</phrase></textobject>
+</inlinemediaobject></simpara>
+<section xml:id="_tag_table">
+<title>Tag table</title>
+<simpara>The first table contains a list of tags associated with the selected
+query. If documents from a tag have been assigned to users, the columns
+show some basic information about the results of the screening,
+otherwise, you will see a slider, with which you can adjust the number
+of documents from the tag which you want to assign to users. Click
+delete to delete this tag and its associated user/document assignments.</simpara>
+</section>
+<section xml:id="_criteria">
+<title>Criteria</title>
+<simpara>Enter text here that describes the inclusion/exclusion criteria for the
+query. This will appear on the screening page as a reminder to users.
+You can use html to customise text appearance, e.g.</simpara>
+<literallayout class="monospaced">This document is about
+&lt;ul&gt;
+&lt;li&gt;&lt;b&gt;Biochar&lt;/b&gt;
+&lt;li&gt;&lt;i&gt;Climate Change&lt;/i&gt;</literallayout>
+<simpara>will appear as</simpara>
+<sidebar>
+This document is about
+<ul>
+<li><b>Biochar</b>
+<li><i>Climate Change</i>
+</ul>
+</sidebar>
+<simpara>Press the <emphasis role="strong">Save changes</emphasis> button to save any changes you make to the
+criteria</simpara>
+</section>
+<section xml:id="_user_table">
+<title>User table</title>
+<simpara>This table contains a list of users. Press the switch in the active
+column to associate them with this query. Once they are associated with
+the query they can be assigned documents to screen.</simpara>
+</section>
+<section xml:id="_assignment_box">
+<title>Assignment box</title>
+<simpara>This box completes the assignment of documents. Choose between <emphasis role="strong">Split
+Documents</emphasis> (to divide the documents equally between the active users) Or
+<emphasis role="strong">Double Check Documents</emphasis> (to assign each document to every user), and
+press the assign button to complete the document assignment.</simpara>
+<simpara>To remove all document-user assignments from this query, press the
+<emphasis>remove</emphasis> button</simpara>
+</section>
+</section>
+<section xml:id="__link_xl_href_https_apsis_mcc_berlin_net_scopint_user_user_link">
+<title><link xl:href="https://apsis.mcc-berlin.net/scopint/user/">User</link></title>
+<simpara><inlinemediaobject>
+<imageobject>
+<imagedata fileref="images/user.png"/>
+</imageobject>
+<textobject><phrase>User</phrase></textobject>
+</inlinemediaobject>
+The <emphasis role="strong">user</emphasis> page shows each user a list of query-tag combinations for
+which they have been assigned documents for review. The most important
+column is the <emphasis role="strong">To review</emphasis> column, which shows assigned documents which
+have not yet been reviewed. Click on the highlighted numbers in that
+column to begin / resume reviewing those documents. The <emphasis role="strong">Reviewed</emphasis>
+column allows you to rescreen all documents which have already been
+screened. The two other columns allow you to rescreen all the documents
+in each respective category.</simpara>
+<simpara>This page also gives an overview of the relevance. The percentage is
+calculated as the number of documents marked relevant over the number of
+documents marked <emphasis role="strong">relevant</emphasis> <emphasis>or</emphasis> <emphasis role="strong">irrelevant</emphasis>.</simpara>
+</section>
+<section xml:id="_screen">
+<title>Screen</title>
+<simpara><inlinemediaobject>
+<imageobject>
+<imagedata fileref="images/screen.png"/>
+</imageobject>
+<textobject><phrase>User</phrase></textobject>
+</inlinemediaobject>
+The <emphasis role="strong">Screen</emphasis> page shows you a document for screening that belongs to a selected
+tag and is unrated or rated according to the link clicked at the user page.
+The page highlights the
+words in the abstract with match query terms, and provides a link to the full
+document (Note that this may be behind a paywall) for further clarification.
+A progress bar shows how many documents in the category you clicked on are still
+to be reviewed.
+From this page, you can</simpara>
+<itemizedlist>
+<listitem>
+<simpara>Write a note that will be attached to this document (using the text box and
+the add note button)</simpara>
+</listitem>
+<listitem>
+<simpara>Associate the document with a technology it has not already been associated
+with (by clicking on grey technology buttons)</simpara>
+</listitem>
+<listitem>
+<simpara>Rate the relevance of the document (by clicking the relevant button below the
+document box)</simpara>
+</listitem>
+</itemizedlist>
+<simpara>Once you rate the document, the next document that matches the criteria will
+be loaded. Press <emphasis role="strong">back</emphasis> to load the last document to be reviewed (Note that
+substantial revisions may be easier from the <link xl:href="#documents">documents</link> page).</simpara>
+</section>
+<section xml:id="_technologies">
+<title>Technologies</title>
+<simpara><inlinemediaobject>
+<imageobject>
+<imagedata fileref="images/technologies.png"/>
+</imageobject>
+<textobject><phrase>Technologies</phrase></textobject>
+</inlinemediaobject></simpara>
+<simpara>From the <emphasis role="strong">technologies</emphasis> page, you can inspect the technologies in the system,
+update some basic information, and add new technologies.</simpara>
+</section>
+</section>
+<section xml:id="_vignettes">
+<title>Vignettes</title>
+<section xml:id="_document_upload">
+<title>Document upload</title>
+<section xml:id="_entering_the_query">
+<title>Entering the query</title>
+<simpara>From the <link xl:href="#home">Home</link> page</simpara>
+<itemizedlist>
+<listitem>
+<simpara>Scroll to the <emphasis role="strong">query getter</emphasis> form*</simpara>
+</listitem>
+<listitem>
+<simpara>Enter a name for the query</simpara>
+</listitem>
+<listitem>
+<simpara>Select whether the query is to be applied to <emphasis>Web of Science</emphasis> <emphasis>Scopus</emphasis> or
+<emphasis>internal</emphasis> if it is to combine two existing queries</simpara>
+</listitem>
+<listitem>
+<simpara>Enter the query text (Make sure you have checked this on the appropriate
+database first)</simpara>
+</listitem>
+<listitem>
+<simpara>Click the <emphasis role="strong">Search Query</emphasis> Button to begin.</simpara>
+</listitem>
+</itemizedlist>
+<simpara>This may take some time to take you to the next page, please wait patiently.
+The next page may not have found the log file immediately, so please refresh
+a few times before giving up. If documents fail to download, try again. If you
+still do not have success, raise an issue
+<link xl:href="https://github.com/mcallaghan/tmv/issues">here</link>, or contact callaghan [at]
+mcc-berlin.net.</simpara>
+<simpara><inlinemediaobject>
+<imageobject>
+<imagedata fileref="images/get_query.gif"/>
+</imageobject>
+<textobject><phrase>get query</phrase></textobject>
+</inlinemediaobject></simpara>
+</section>
+<section xml:id="_uploading_resulting_documents">
+<title>Uploading resulting documents</title>
+<simpara>From the <link xl:href="#query-progress">Query progress</link> page,</simpara>
+<itemizedlist>
+<listitem>
+<simpara>Refresh until all documents have been downloaded (this may take some time)</simpara>
+</listitem>
+<listitem>
+<simpara>Press the button (once) to upload documents</simpara>
+</listitem>
+</itemizedlist>
+<simpara>This may also take some time: please wait for the page to refresh, resubmitting
+the form may start the process from the beginning.</simpara>
+<simpara><inlinemediaobject>
+<imageobject>
+<imagedata fileref="images/upload_query.gif"/>
+</imageobject>
+<textobject><phrase>upload query</phrase></textobject>
+</inlinemediaobject></simpara>
+</section>
+</section>
+<section xml:id="_screening_results">
+<title>Screening results</title>
+<section xml:id="_assigning_documents_to_users">
+<title>Assigning documents to users</title>
+<simpara>From the <link xl:href="#home">Home</link> page</simpara>
+<itemizedlist>
+<listitem>
+<simpara>find the appropriate query, using the user
+and technology buttons to filter queries</simpara>
+</listitem>
+<listitem>
+<simpara>click on the link in the
+Documents column.</simpara>
+</listitem>
+</itemizedlist>
+<simpara><inlinemediaobject>
+<imageobject>
+<imagedata fileref="images/qselect.gif"/>
+</imageobject>
+<textobject><phrase>qselect</phrase></textobject>
+</inlinemediaobject></simpara>
+<simpara>From the <link xl:href="#documents">Documents</link> Page</simpara>
+<itemizedlist>
+<listitem>
+<simpara>tag all the documents, or filter and tag the documents if desired, and
+go to the query page</simpara>
+</listitem>
+</itemizedlist>
+<simpara><inlinemediaobject>
+<imageobject>
+<imagedata fileref="images/tagall.gif"/>
+</imageobject>
+<textobject><phrase>tagall</phrase></textobject>
+</inlinemediaobject></simpara>
+<simpara>From the <link xl:href="#query">Query</link> Page</simpara>
+<itemizedlist>
+<listitem>
+<simpara>define the inclusion/exclusion criteria
+which will appear when screening documents</simpara>
+</listitem>
+<listitem>
+<simpara>assign users to the the
+query</simpara>
+</listitem>
+<listitem>
+<simpara>drag the slider to adjust the number of documents to be screened</simpara>
+</listitem>
+<listitem>
+<simpara>select between <emphasis>double check</emphasis> and <emphasis>split documents</emphasis></simpara>
+</listitem>
+<listitem>
+<simpara>click <emphasis>assign</emphasis> to assign the documents</simpara>
+</listitem>
+</itemizedlist>
+<simpara><inlinemediaobject>
+<imageobject>
+<imagedata fileref="images/assign.gif"/>
+</imageobject>
+<textobject><phrase>assign</phrase></textobject>
+</inlinemediaobject></simpara>
+</section>
+<section xml:id="_screen_assigned_documents">
+<title>Screen Assigned Documents</title>
+<simpara>From the user page</simpara>
+<itemizedlist>
+<listitem>
+<simpara>Click on the link in the <emphasis>To Review</emphasis> for the query
+you want to screen</simpara>
+</listitem>
+<listitem>
+<simpara>For each document, choose the button from the four
+buttons which best describes the relevance of this document</simpara>
+</listitem>
+<listitem>
+<simpara>You can
+add notes</simpara>
+</listitem>
+<listitem>
+<simpara>If you think the document is associated with another
+technology, click the grey button for that technology</simpara>
+</listitem>
+<listitem>
+<simpara>You can exit and
+return to the same place at any time</simpara>
+</listitem>
+<listitem>
+<simpara>You can go back if you made a
+mistake, or revisit your results by clicking on the <emphasis>reviewed</emphasis> link in
+your user page</simpara>
+</listitem>
+</itemizedlist>
+<simpara><inlinemediaobject>
+<imageobject>
+<imagedata fileref="images/screen.gif"/>
+</imageobject>
+<textobject><phrase>screen</phrase></textobject>
+</inlinemediaobject></simpara>
+</section>
+<section xml:id="_compare_screening_results">
+<title>Compare Screening results</title>
+<simpara>From the <link xl:href="#documents">Documents</link> page</simpara>
+<itemizedlist>
+<listitem>
+<simpara>Select the tag field, and filter
+results by the appropriate tag</simpara>
+</listitem>
+<listitem>
+<simpara>From the greyed out fields, select the
+users for whom you want to compare ratings (this may take some time to
+load)</simpara>
+</listitem>
+<listitem>
+<simpara>You can compare ratings for each document, and adjust ratings by
+clicking on the appropriate table cell</simpara>
+</listitem>
+<listitem>
+<simpara>You can view document relevance
+percentages at your user page</simpara>
+</listitem>
+<listitem>
+<simpara>You can download the rated documents by
+clicking on the download button (all selected fields are included in a
+csv file)</simpara>
+</listitem>
+</itemizedlist>
+<simpara><inlinemediaobject>
+<imageobject>
+<imagedata fileref="https://github.com/mcallaghan/tmv/raw/master/documentation/compare_screen.gif"/>
+</imageobject>
+<textobject><phrase>compare screen</phrase></textobject>
+</inlinemediaobject></simpara>
+</section>
+</section>
+</section>
+</article>

@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?asciidoc-toc?>
+<?asciidoc-numbered?>
+<article xmlns="http://docbook.org/ns/docbook" xmlns:xl="http://www.w3.org/1999/xlink" version="5.0" xml:lang="en">
+<info>
+<title>Scoping Review Protocol</title>
+<date>2017-03-29</date>
+</info>
+<simpara>The fundamental requirement for submissions to Environmental
+Research Reviews is transparency over
+<link xl:href="http://iopscience.iop.org/journal/1748-9326/page/Environmental%20Research%20Reviews">
+“how articles were
+accumulated and what criteria were used to justify
+inclusion/exclusion in the review”</link>. In order to formalize
+this procedure, ensure consistency across “technology teams”
+as well as reproducibility to the extent possible, we
+(the “project team”) develop a Scoping Protocol here.
+This protocol comprises three main steps: first,
+we will define the search query that will be used to capture
+relevant papers in the Web of Science and Scopus
+literature databases; second, we will filter and
+exclude documents that are not relevant for an overall
+scientometric assessment of the NETs literature; third,
+we will filter and identify a sub-set of documents that
+are specifically relevant for assessing global NET potentials,
+costs and selected side-effects.</simpara>
+<figure xml:id="protocol_diagram">
+<title>Overview of scoping procedure. Each task and process step is described in detail below.</title>
+<mediaobject>
+<imageobject>
+<imagedata fileref="images/protocol_diagram.png"/>
+</imageobject>
+<textobject><phrase>Protocol procedure</phrase></textobject>
+</mediaobject>
+</figure>
+<simpara>An <link xl:href="https://apsis.mcc-berlin.net">IT system</link> has been set up to
+help us follow this process. It is documented
+<link xl:href="scoping-Documentation">here</link>.</simpara>
+<simpara>This protocol can not describe all possible eventualities, so we have
+set up an <link xl:href="Scoping-FAQ">FAQ</link> to collect and answer questions about what we should do
+in circumstances that are unclear.</simpara>
+<section xml:id="_defining_the_search_query">
+<title>Defining the search query</title>
+<simpara>The project team developed a search query for the relevant
+NETs in <xref linkend="Minx2017"/>. This is available in the Supplementary
+Information of the paper and readily available in our
+<link xl:href="https://apsis.mcc-berlin.net">review portal</link>.
+The purpose of this query was to have a high-quality search that could be quickly reproduced for the sake of transparency, it is therefore rather restrictive in scope. It was also only applied and optimised for search results from the Web of Science (WoS).
+In this systematic review project, we seek to be as
+comprehensive as possible in terms of literature coverage.
+Therefore we will also search Scopus, and take additional
+measures to identify further references (see Section 4).
+We also hand-filter search results here, meaning we can
+expand the scope of the search query and remove
+irrelevant results as they appear.</simpara>
+<section xml:id="_review_and_refine_the_search_query">
+<title>Review and refine the search query:</title>
+<simpara>We want a search query that speaks to the research question
+“What is the relevant literature corpus on NETs?”.
+Relevant articles are articles that focus on the CO2/GHG
+removal potential or the technology costs or side-effects
+related to the removal capability of one or multiple NETs.
+Each technology teams should review and refine the search
+query based on this making sure that the existing query is
+not too restrictive and does not miss too many articles.
+Note that each technology team will hand-select articles in
+the next steps (Scoping Review I and II), so search quality
+is not so much of a concern as in Minx et al. (2017) –
+particularly for NETs with a modest literature corpus.</simpara>
+</section>
+</section>
+<section xml:id="_scoping_review_i_identifying_the_relevant_literature">
+<title>Scoping Review I: Identifying the relevant literature</title>
+<simpara>Scoping Review I aims to identify the relevant literature corpus on NETs for
+Part 1 of the trilogy based on the results from the above
+search query as well as additional measures outlined in
+Section 4. Hence, as the project develops additional
+articles will be imported into the online review system.
+You will be informed by our online system as new references
+are imported for review. To ensure transparency and
+reproducibility scoping reviews need to be undertaken by
+multiple (at least 2) people.</simpara>
+<section xml:id="_agree_on_inclusion_and_exclusion_criteria">
+<title>Agree on inclusion and exclusion criteria</title>
+<simpara>Before starting the scoping review the technology team will define
+inclusion and exclusion criteria and make them explicit within the review system</simpara>
+</section>
+<section xml:id="_sample_screening">
+<title>Sample screening</title>
+<simpara>The technology team will screen random samples of documents
+(e.g. in batches of 25) on the online platform to become familiar
+with the procedure and train their judgements on which documents
+are relevant based on their inclusion and exclusion criteria.
+A document is either: (1) included (it deals with the NET as the core
+subject of study); (2) marked as relevant for a different NET
+(or this and another NET); or (3) excluded.
+The team should meet and discuss the screening results.
+In case of divergence in judgements inclusion and exclusion criteria
+may need to be refined (2.1). Sample screening has been successful,
+if at least 90% of the judgements are consistent across reviewers.</simpara>
+</section>
+<section xml:id="_full_individual_screening">
+<title>Full individual screening</title>
+<simpara>Documents are divided between the team and screened on the online
+platform, as above. Depending on the size of the corpus, this may
+take some time. NETs that have a larger body of literature will
+require more individuals – as necessary – to work on the screening.</simpara>
+</section>
+</section>
+<section xml:id="_scoping_review_ii_identifying_potentials_costs_and_side_effects">
+<title>Scoping Review II: Identifying potentials, costs and side-effects</title>
+<simpara>Scoping Review II starts from the hand-selected sample of studies for the
+respective NETs. It identifies the relevant studies for Part 2 of the trilogy
+that aims to assess the global CO2/GHG removal potential,
+technology costs as well as key side effects discussed in the literature.</simpara>
+<section xml:id="_identify_key_side_effects">
+<title>Identify key side-effects:</title>
+<simpara>The project team will provide a list of review articles to the technology
+team relevant for the respective NET. In a first step, a comprehensive
+list of side-effects discussed in these reviews will be compiled by the
+technology teams. In a second step, the technology teams will select the
+five most relevant side-effects based on their expert judgement.</simpara>
+</section>
+<section xml:id="_agree_on_inclusion_and_exclusion_criteria_2">
+<title>Agree on inclusion and exclusion criteria:</title>
+<simpara>Each technology team will identify the relevant inclusion and exclusion
+criteria for the identification of studies for their assessment of global
+CO2/GHG removal potential, technology costs as well as selected side-effects.</simpara>
+</section>
+<section xml:id="_sample_screening_2">
+<title>Sample screening.</title>
+<simpara>As above. Each technology team will screen random samples of
+documents (25 total) on the online platform to become familiar
+with the procedure and train their judgements on which documents
+are relevant based on their inclusion and exclusion criteria.
+A document is either: (1) included (it deals with the NET as the
+  core subject of study); or (2) excluded. Each technology team
+  should meet and discuss the screening results. In case of
+  divergence in judgements inclusion and exclusion criteria may
+  need to be refined (3.1). Sample screening has been successful,
+  if at least 90% of the judgements are consistent across reviewers.</simpara>
+</section>
+<section xml:id="_full_individual_screening_2">
+<title>Full individual screening.</title>
+<simpara>All documents are divided between the team and screened
+on the online platform, as above.</simpara>
+</section>
+</section>
+<section xml:id="_additional_measures_for_a_comprehensive_identification_of_nets_literature">
+<title>Additional measures for a comprehensive identification of NETs literature</title>
+<simpara>Our search query is restricted to WoS and Scopus.
+This does not represent the entire peer-reviewed literature
+and leaves out most of the non-peer-reviewed literature.
+We will take three additional measures to widen the coverage
+beyond WoS and Scopus.</simpara>
+<section xml:id="__snowballing">
+<title>“Snowballing”.</title>
+<simpara>The project team will trace the citations and references of relevant
+articles from the WoS and Scopus forward (citations) and backward
+(references). Such prodecure can highlight articles which have not
+been captured by our search queries. This functionality is still
+under development. The project team will notify further on
+procedures once development is concluded.</simpara>
+</section>
+<section xml:id="_emailing_authors">
+<title>Emailing authors:</title>
+<simpara>The project team will build an email list that includes all
+corresponding authors of relevant articles identified in WoS and
+Scopus. Standardised emails will be sent to all these authors with
+a list of relevant papers on NETs they have (co-)authored. They
+will be asked to notify us of any missing publications.</simpara>
+</section>
+<section xml:id="_manual_reference_import">
+<title>Manual reference import:</title>
+<simpara>Each technology team may have additional references at hand that are
+not covered by other procedures. In this case they are asked to
+manually import them to the online system.
+Note that the online system will automatically keep track
+over the way how a reference has been identified.
+This is crucial for transparency and reproducibility.</simpara>
+</section>
+</section>
+<section xml:id="_references">
+<title>References</title>
+<bibliodiv>
+<bibliomixed>
+<bibliomisc><anchor xml:id="Minx2017" xreflabel="[Minx2017]"/>[Minx2017] Minx, J.C., Lamb, William, Callaghan, Max W., Borbnmann, Lutz,
+&amp; Fuss, S. (2017)</bibliomisc>
+</bibliomixed>
+</bibliodiv>
+</section>
+</article>
