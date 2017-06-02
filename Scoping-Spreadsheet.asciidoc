@@ -1,0 +1,82 @@
+= Protocol for filling in a technology spreadsheet
+:toc:
+
+
+For the purpose of data collection across studies and technologies,
+we decided to create a Google sheet document with a harmonised
+spreadsheet across technologies. The technology spreadsheet (TS)
+that we developed aims at balancing ease-of-use, flexibility,
+transparency and standardization. Each TS contains 22 columns
+and has a header with 3 rows. The first three columns, in gray,
+are used to identify a document by using it's ID (UT), publication
+year (PY) and a citation (CITATION). The next 15 columns
+are used for the qualitative and quantitative data that we want
+to systematically collect across studies, i.e. potentials, costs
+and side effects.
+
+== Data Categorisation
+
+Columns 4-6 are used to categorise qualitative and quantitative data.
+They are highlighted in orange. We distinguish 3 main categories:
+year, system boundaries and system conditions.
+* Year: the year of the data (if available)
+* System boundaries: the spatial scope of the data (e.g. global, regional, national, local, biome, plant-level, technology-level …)
+* System conditions: any type of categorical data that identifies the data. Multiple conditions can be put in this column. They must be separated by a semi-colon. (e.g. species-specific, on degraded land, monoculture, technology, site, ...)
+
+== Potentials
+
+Potentials are located between columns 7-11 and are highlighted in blue.
+The common unit is defined in the first row (e.g. tCO2/yr). The
+variables relative to potentials are defined in the third row.
+The first two columns contain the original unit, as found in the
+document, and the conversion factor to the common unit. The next
+columns can be used to enter estimates or ranges of total
+potentials. These columns must not be changed. However for
+transparency purposes, one can add additional columns
+before the total potentials that are sub-categories of
+the totals. For instance, a few BECCS studies provide
+ranges for a variety of crop types. One could add
+new columns for each of these crop types and the sum of
+estimates would be placed in totalPotentials. Quantitative
+variables must contain a name (e.g. dedicatedCrops) and a
+statistic (e.g. estimate, min, max …) separated by a dot.
+(e.g. dedicatedCrops.min). In case of cumulative values,
+the suffix “_cum” should be appended to the statistic
+(e.g. totalPotential.estimate_cum). To keep things tidy,
+one can hide these columns later
+(select columns > right-click > Hide columns).
+When several estimates and/or ranges exist in a document,
+multiple entries can be added to the spreadsheet as long as
+they are categorised using the data categorisation columns.
+If no data can be found leave columns empty.
+
+
+== Costs
+
+Costs are located between columns 12-16 and are highlighted in
+red. Likewise, the common unit is defined in the first row
+(e.g. $US(2011)/tCO2) and the variables relative to costs
+are defined in the third row. Please make collect the year
+of currency whenever possible. When several estimates and/or
+ranges exist in a document, multiple entries can be
+added to the spreadsheet as long as they are categorised
+using the data categorisation columns. If no data can
+be found leave columns empty.
+
+== Side Effects
+
+Side effects are located between columns 17-20 and
+are highlighted in green. They are separated between
+Positive and Negative (see second row). Each side
+effect should then be allocated to a column in the
+third row. If no information can be found leave columns
+empty. If qualitative information is available
+(e.g. significant or insignificant impact on the
+albedo, but no quantitative estimate), an additional
+column can be added in the same way as described under
+“Potentials”.
+
+== Comments and Exclusion criteria
+
+Comments may be added when necessary. Exclusion criteria
+must be clearly stated when a study is discarded.
