@@ -19,6 +19,7 @@ and side effects.
 Columns 4-6 are used to categorise qualitative and quantitative data.
 They are highlighted in orange. We distinguish 3 main categories:
 year, system boundaries and system conditions.
+
 * Year: the year of the data (if available)
 * System boundaries: the spatial scope of the data (e.g. global, regional, national, local, biome, plant-level, technology-level …)
 * System conditions: any type of categorical data that identifies the data. Multiple conditions can be put in this column. They must be separated by a semi-colon. (e.g. species-specific, on degraded land, monoculture, technology, site, ...)
