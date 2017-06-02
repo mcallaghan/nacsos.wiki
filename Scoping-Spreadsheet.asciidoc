@@ -16,6 +16,8 @@ and side effects.
 
 == Data Categorisation
 
+image:images/categorisation.png[Categorisation]
+
 Columns 4-6 are used to categorise qualitative and quantitative data.
 They are highlighted in orange. We distinguish 3 main categories:
 year, system boundaries and system conditions.
