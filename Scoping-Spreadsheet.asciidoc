@@ -16,7 +16,7 @@ and side effects.
 
 == Data Categorisation
 
-image:images/categorisation.png[Categorisation]
+image:images/categorisation.PNG[Categorisation]
 
 Columns 4-6 are used to categorise qualitative and quantitative data.
 They are highlighted in orange. We distinguish 3 main categories:
@@ -27,6 +27,8 @@ year, system boundaries and system conditions.
 * System conditions: any type of categorical data that identifies the data. Multiple conditions can be put in this column. They must be separated by a semi-colon. (e.g. species-specific, on degraded land, monoculture, technology, site, ...)
 
 == Potentials
+
+image:images/potentials.PNG[Potentials]
 
 Potentials are located between columns 7-11 and are highlighted in blue.
 The common unit is defined in the first row (e.g. tCO2/yr). The
@@ -56,6 +58,8 @@ If no data can be found leave columns empty.
 
 == Costs
 
+image:images/costs.PNG[Costs]
+
 Costs are located between columns 12-16 and are highlighted in
 red. Likewise, the common unit is defined in the first row
 (e.g. $US(2011)/tCO2) and the variables relative to costs
@@ -67,6 +71,8 @@ using the data categorisation columns. If no data can
 be found leave columns empty.
 
 == Side Effects
+
+image:images/side_effects.PNG[Side Effects]
 
 Side effects are located between columns 17-20 and
 are highlighted in green. They are separated between
@@ -80,6 +86,8 @@ column can be added in the same way as described under
 “Potentials”.
 
 == Comments and Exclusion criteria
+
+image:images/comments.PNG[Comments]
 
 Comments may be added when necessary. Exclusion criteria
 must be clearly stated when a study is discarded.
