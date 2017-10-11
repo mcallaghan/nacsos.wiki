@@ -17,7 +17,14 @@ sets of documents for further analysis link:#documents[read more]
 
 == Pages
 
+=== link:https://apsis.mcc-berlin.net/scoping/[Home] (Project)
 
+image:images/Project.PNG[Home]
+
+The home page shows a list of projects you are a part of. You can create
+new projects from here, or manage the projects you have access to. Queries,
+documents, relevance ratings and all other information are organised into
+projects.
 
 === link:https://apsis.mcc-berlin.net/scoping/[Home] (Queries)
 
