@@ -13,7 +13,9 @@ link:#screening-results[read more]
 There are tools for sorting documents and you can download metadata from
 sets of documents for further analysis link:#documents[read more]
 
+You can also run topic models on the queries you put into the database, and view these interactively (not yet documented).
 
+We are experimenting with machine learning to improve document screening efficiency with large collections of documents. Some routines have been developed, but it is not yet built into the tool. Contact callaghan[at]mcc-berlin.net for more information.
 
 == Pages
 
